@@ -8,6 +8,7 @@
 
 This repository is structured as a monorepo, with various packages located in this `libs/` directory. Packages to note in this directory include:
 
+
 ```txt
 core/             # Core primitives and abstractions for langchain
 langchain/        # langchain-classic
